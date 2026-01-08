@@ -1,0 +1,99 @@
+nav ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+    height: 500px;
+    color: aliceblue;
+}
+.falcon{
+    background-color: black;
+    color: aliceblue;
+    height: 750px;
+    background-color: black;
+}
+.Falcon{
+    text-align: center;
+    margin-top: 200px;
+}
+.rasm{
+    background-size: cover;
+    height: 500vh;
+}
+.oy{
+    background-image: url(./oy.svg);
+    background-size: cover;
+    height: 150vh;
+    color: aliceblue;
+    text-align: center;
+}
+
+.Heavy{
+    margin-top: -30px;
+}
+.lester{
+    
+    background-color: black;
+    color: aliceblue;
+    height: 1900px;
+    padding-top: 500px;
+    padding-left: 200px;
+}
+
+footer h1{
+    text-align: center;
+}
+footer div ul{
+    display: flex;
+  gap: 70px;
+  margin-left: 650px;
+}
+.for{
+    text-align: center;
+}
+footer div input{
+    text-align: center;
+    width: 260px;
+    height: 60px;
+    margin-top: 60px;
+}
+footer{
+    background-color: black;
+    height: 50vh;
+    color: white;
+    list-style: none;
+    padding-top: 200px;
+}
+.markaz{
+    padding-top: 400px;
+    margin-left: 50px;
+}
+div h1{
+    padding-top: 40px;
+}
+.mass ul{
+    list-style: none;
+
+}
+.mass ul li{
+    list-style: none;
+    margin-top: 30px;
+    color: white;
+
+}
+a{
+    color: white;
+}
+.raketa{
+    position: absolute;
+    top: 200px;
+    left: 1300px;
+    margin-top: 2000px;
+}
+.tvitr li{
+    list-style: none;
+}
